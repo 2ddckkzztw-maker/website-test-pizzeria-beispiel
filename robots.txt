@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://2ddckkzztw-maker.github.io/website-test-pizzeria-beispiel/sitemap.xml
